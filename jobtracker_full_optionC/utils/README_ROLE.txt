@@ -1,0 +1,1 @@
+Role management: For production use Firebase Admin SDK to set custom claims. This demo stores role in users collection at sign-up.
